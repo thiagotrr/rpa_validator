@@ -27,3 +27,7 @@ services:
       FIREBASE_AUTH_EMULATOR_HOST: emuladores:9099
       EXTRACTION_MODE: auto
       TOLERANCIA_CENTAVOS: "2"
+      # Layout da amostra real (Nova Lima, out/2026): provisório até a H01
+      SHEET_COMPETENCIA_CELL: A2
+      SHEET_CODIGO_EMPRESA_CELL: K3
+      SHEET_CNPJ_CELL: E3

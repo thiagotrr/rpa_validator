@@ -31,6 +31,7 @@ ENV PORT=8080 STATIC_DIR=/app/static
 WORKDIR /app
 COPY backend/pyproject.toml ./
 COPY backend/app ./app
+COPY backend/scripts ./scripts
 RUN pip install --no-cache-dir .
 COPY --from=front /front/dist ./static
 RUN useradd --create-home --uid 10001 app
