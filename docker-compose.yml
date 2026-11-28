@@ -11,3 +11,19 @@ services:
     ports:
       - "8080:8080" # Firestore
       - "9099:9099" # Auth
+  app:
+    build:
+      context: .
+      target: final
+    ports:
+      - "8000:8080" # a 8080 do host é do emulador do Firestore
+    depends_on:
+      - emuladores
+    environment:
+      FIREBASE_WEB_API_KEY: chave-local # com o emulador do Auth, qualquer valor serve
+      GCP_PROJECT: demo-rpa
+      REPOSITORY_BACKEND: firestore
+      FIRESTORE_EMULATOR_HOST: emuladores:8080
+      FIREBASE_AUTH_EMULATOR_HOST: emuladores:9099
+      EXTRACTION_MODE: auto
+      TOLERANCIA_CENTAVOS: "2"
