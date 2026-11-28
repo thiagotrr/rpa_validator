@@ -10,7 +10,7 @@ worktrees
 venv
 .pytest_cache
 .ruff_cache
-node_modules
+**/node_modules
 frontend/node_modules
 frontend/dist
 backend/static
@@ -25,3 +25,4 @@ CLAUDE.md
 CLAUDE.local.md
 Dockerfile
 .dockerignore
+**/*.tsbuildinfo
